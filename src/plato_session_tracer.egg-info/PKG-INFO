@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: plato-session-tracer
+Version: 0.1.0
+Summary: Record kernel session traces for Neural Plato training data
+License: MIT
+Project-URL: Repository, https://github.com/SuperInstance/plato-session-tracer
+Requires-Python: >=3.8
